@@ -4,7 +4,7 @@
 * **Ximena Barrera Mejía** (CC. 1047008096) - `Ximena_barrera23232@elpoli.edu.co`
 * **Jonathan Pino** (CC. 1037599616) - `Jhonatan_pino01171@elpoli.edu.co`
 
-Candy Line
+#Candy Line
 
 Software para la gestión de ventas e inventario de Candy Line, un negocio de dulces del barrio Aranjuez, en Medellín. Hoy el negocio lleva los pedidos, los clientes y los pagos en un cuaderno, sin control de inventario. Este proyecto busca reemplazar eso.
 
