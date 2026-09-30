@@ -17,6 +17,8 @@ Software para la gestión de ventas e inventario de Candy Line, un negocio de du
 - Generar el recibo para el cliente y para el domiciliario
 - Sacar reportes de ventas y de entregas por domiciliario
 
+ <img src="https://github.com/user-attachments/assets/5630fb54-dfea-4cf6-93af-8991b20a3ae4" alt="Diagrama de causa y efecto" width="600">
+
 
 ## Tecnologías
 
@@ -44,9 +46,9 @@ La empresa no controla su inventario: solo vuelve a comprar un producto cuando v
 
 Por todo esto, el negocio necesita un software que le permita registrar los productos disponibles para controlar el inventario, guardar la información de proveedores y clientes, registrar una venta con su información y generar un recibo que se pueda enviar al cliente y al domiciliario, y sacar los reportes de ventas y de los pedidos llevados por los domiciliarios para pagarles esas entregas extras.
 
-   <img src="https://github.com/user-attachments/assets/5630fb54-dfea-4cf6-93af-8991b20a3ae4" alt="Diagrama de causa y efecto" width="600">
 
-
+ <img src="https://github.com/user-attachments/assets/57a4d228-bb42-41d7-a203-b1d3537b744f" alt="Diagrama de causa y efecto" width="600">
+  
 ---
 
 ## Objetivos
