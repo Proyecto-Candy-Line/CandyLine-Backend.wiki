@@ -44,7 +44,8 @@ La empresa no controla su inventario: solo vuelve a comprar un producto cuando v
 
 Por todo esto, el negocio necesita un software que le permita registrar los productos disponibles para controlar el inventario, guardar la información de proveedores y clientes, registrar una venta con su información y generar un recibo que se pueda enviar al cliente y al domiciliario, y sacar los reportes de ventas y de los pedidos llevados por los domiciliarios para pagarles esas entregas extras.
 
-<img width="2702" height="1512" alt="diagrama-espina-de-pescado" src="https://github.com/user-attachments/assets/65c4e8ed-9406-4cb9-ab68-4232985c4450" />
+   <img width="1456" height="816" alt="diagrama-espina-de-pescado" src="https://github.com/user-attachments/assets/xxxxxxxx" />
+
 
 
 ---
