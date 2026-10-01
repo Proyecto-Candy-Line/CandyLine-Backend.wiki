@@ -32,7 +32,7 @@ PHP - PostgreSQL y Apache.
 4. Poner los datos de conexión a la base de datos en el archivo de configuración.
 5. Abrir el proyecto desde el navegador en `localhost`.
 
-Planteamiento del problema
+# Planteamiento del problema
 
 La empresa no controla su inventario: solo vuelve a comprar un producto cuando ve que se va a acabar en la bodega o cuando ya se acabó. Además, toda la operación de ventas depende de anotaciones a mano en un cuaderno. De esa forma de trabajar salen varias dificultades:
 
